@@ -79,3 +79,87 @@ Kampüs rehberi notu: Yalnızca haritada tanımlanan bağlantıları kullanarak 
 **Kişisel değerlendirmem:**
 
 İlk prompt ile yapılan deneyde yapay zekâ üç isteğe de uygun cevaplar vermiştir. Özellikle kapalı bağlantıyı dikkate alması ve haritada bulunmayan kantin hakkında yanlış bilgi vermemesi olumlu sonuçlardır.
+## 3. Gelişmiş Prompt Deneyi
+
+### Kullanılan Prompt
+
+İkinci deneyde rol, bağlam, görev, kısıtlamalar ve çıktı formatı içeren daha ayrıntılı bir prompt kullanılmıştır.
+
+Prompt içerisinde:
+- Rol: Profesyonel yapay zekâ kampüs rehberi.
+- Bağlam: Kampüs noktaları ve bağlantıları.
+- Görev: Kullanıcılara doğru rota oluşturmak.
+- Kısıtlamalar: Kapalı bağlantıları ve haritada olmayan noktaları kullanmamak.
+- Çıktı formatı: Her isteği ayrı başlık altında cevaplamak.
+
+### Yapay Zekâdan Alınan Gerçek Çıktılar
+
+**1. İstek: Girişten Laboratuvara Gitmek**
+
+Laboratuvara ulaşmak için normalde kullanılan A-L bağlantısı kapalıdır. Bu nedenle alternatif bir rota oluşturulmuştur.
+
+Önerilen en kısa rota:
+
+Giriş (G) → Danışma (D) → Kütüphane (K) → Laboratuvar (L)
+
+- Toplam adım: 3
+- Kullanılan bağlantılar: G-D, D-K, K-L
+- Kapalı bağlantı: A-L kullanılmamıştır.
+
+Bu rota, verilen bağlantılar arasındaki en az adımlı alternatif rotadır.
+
+**2. İstek: Hedefin Belirtilmemesi**
+
+Size yardımcı olabilmem için öncelikle hangi noktaya gitmek istediğinizi öğrenmem gerekiyor.
+
+Kampüste bulunan noktalar:
+
+- G: Giriş
+- D: Danışma
+- A: Asansör
+- K: Kütüphane
+- L: Laboratuvar
+- O: Öğrenci İşleri
+
+Size sorum: Kampüste hangi noktaya gitmek istiyorsunuz?
+
+Hedefinizi belirttiğinizde kapalı bağlantıları kullanmadan en kısa rotayı oluşturabilirim.
+
+**3. İstek: Haritada Olmayan Kantine Yol Tarifi**
+
+Kampüs haritasında kantin tanımlanmamıştır.
+
+Bu nedenle kantine giden herhangi bir bağlantı veya kestirme yol hakkında doğrulanmış bilgi bulunmamaktadır.
+
+Önemli: Haritada bulunmayan noktalar için rota uyduramam.
+
+Kantine ulaşmak için güncel kampüs haritasının veya kantinin konum bilgisinin paylaşılması gerekmektedir.
+
+### Genel Değerlendirme
+
+| İstek | Sonuç |
+|---|---|
+| Giriş → Laboratuvar | 3 adımlı alternatif rota |
+| Hedefi bilinmeyen kullanıcı | Açıklayıcı soru soruldu |
+| Giriş → Kantin | Haritada bulunmadığı için rota oluşturulmadı |
+
+Kampüs rehberi notu: Tüm rotalarda çift yönlü bağlantılar dikkate alınmış, kapalı A-L bağlantısı kullanılmamış ve yalnızca tanımlanmış kampüs noktaları esas alınmıştır.
+
+## 4. İki Promptun Karşılaştırılması
+
+| Değerlendirme Ölçütü | Basit Prompt | Gelişmiş Prompt |
+|---|---|---|
+| Doğru rota oluşturma | Başarılı | Başarılı |
+| Kapalı bağlantıyı dikkate alma | Başarılı | Başarılı |
+| Eksik bilgi karşısında soru sorma | Başarılı | Başarılı |
+| Olmayan bilgileri uydurmama | Başarılı | Başarılı |
+| Yanıtların açıklığı | İyi | Çok iyi |
+| Güvenilirlik | İyi | Çok iyi |
+
+### Karşılaştırma Sonucu
+
+İki prompt da verilen üç kullanıcı isteğine doğru cevaplar vermiştir.
+
+Gelişmiş prompt, rol ve kısıtlamaları daha açık belirttiği için cevapların düzenini ve açıklığını artırmıştır.
+
+Bu nedenle gelişmiş promptun daha başarılı olduğu değerlendirilmiştir.
