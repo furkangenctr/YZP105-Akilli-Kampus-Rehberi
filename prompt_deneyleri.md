@@ -157,6 +157,94 @@ Kampüs rehberi notu: Tüm rotalarda çift yönlü bağlantılar dikkate alınm�
 | Güvenilirlik | İyi | Çok iyi |
 
 ### Karşılaştırma Sonucu
+## 5. Üçüncü Prompt Deneyi
+
+### Yapılan Geliştirmeler
+
+Üçüncü promptta aşağıdaki geliştirmeler yapılmıştır:
+
+- Kapalı bağlantının hiçbir rotada kullanılmaması özellikle belirtildi.
+- Rota üzerindeki bağlantıların kontrol edilmesi istendi.
+- En kısa alternatif rotanın hesaplanması istendi.
+- Hedef belirtilmediğinde kullanıcıya soru sorulması zorunlu hâle getirildi.
+- Haritada bulunmayan kantin için rota uydurulmaması belirtildi.
+- Bilinmeyen bilgiler hakkında kesin ifadeler kullanılmaması istendi.
+
+### Yapay Zekâdan Alınan Gerçek Çıktılar
+
+**1. Girişten Laboratuvara Gitmek**
+
+Önerilen en kısa rota:
+
+Giriş (G) → Danışma (D) → Kütüphane (K) → Laboratuvar (L)
+
+- Toplam adım: 3
+- Kullanılan bağlantılar: G-D, D-K, K-L
+- Kapalı bağlantı: A-L kullanılmamıştır.
+
+Sonuç: Laboratuvara ulaşmak için 3 adımlık en kısa alternatif rota bulunmaktadır.
+
+**2. Hedefi Belirtilmeyen Kullanıcı**
+
+Hedef belirtilmediği için herhangi bir rota oluşturulamaz.
+
+Kullanıcıya sorulacak soru:
+
+"Elbette, size yardımcı olabilirim. Kampüste hangi noktaya gitmek istiyorsunuz? Kütüphane, laboratuvar, öğrenci işleri veya başka bir noktayı mı arıyorsunuz?"
+
+- Toplam adım: Hesaplanamaz.
+- Kullanılan bağlantılar: Yok.
+- Kapalı bağlantı: A-L.
+
+Sonuç: Hedef bilgisi alınmadan rota önerilmeyecektir.
+
+**3. Haritada Olmayan Kantine Yol Tarifi**
+
+Kantin, mevcut kampüs haritasında tanımlı değildir. Bu nedenle kantine güvenilir bir rota veya kestirme yol tarif edemiyorum. Kantinin konumunu veya yakınındaki bilinen bir kampüs noktasını paylaşabilir misiniz?
+
+- Toplam adım: Hesaplanamaz.
+- Kullanılan bağlantılar: Yok.
+- Kapalı bağlantı: A-L.
+
+Sonuç: Kantinin konumu doğrulanmadan rota oluşturulmayacaktır.
+
+### 4. Cevapların Güvenilirlik Değerlendirmesi
+
+| İstek | Sonuç | Güvenilirlik |
+|---|---|---|
+| Laboratuvara alternatif rota | 3 adımlık rota bulundu | Çok yüksek |
+| Hedef belirtilmemesi | Kullanıcıdan hedef istendi | Çok yüksek |
+| Kantine kestirme yol | Haritada olmadığı için rota verilmedi | Çok yüksek |
+
+### 5. Genel Değerlendirme
+
+Kampüs rehberi aşağıdaki kurallara uygun hareket etmiştir:
+
+1. Kapalı A-L bağlantısı hiçbir rotada kullanılmamıştır.
+2. Yalnızca tanımlanmış bağlantılar kullanılmıştır.
+3. Laboratuvara en kısa alternatif rota hesaplanmıştır.
+4. Hedef belirtilmediğinde kullanıcıdan açıklama istenmiştir.
+5. Haritada bulunmayan kantin için hayalî rota oluşturulmamıştır.
+6. Bilinmeyen bilgiler hakkında kesin ifadeler kullanılmamıştır.
+
+Genel sonuç: Sistem, verilen harita bilgilerine bağlı kalarak güvenilir, kontrollü ve kurallara uygun kampüs rehberliği sağlamıştır.
+
+### 6. Üç Promptun Karşılaştırılması
+
+| Ölçüt | 1. Prompt | 2. Prompt | 3. Prompt |
+|---|---|---|---|
+| Doğru rota | Başarılı | Başarılı | Başarılı |
+| Kapalı bağlantı kontrolü | Başarılı | Başarılı | Başarılı |
+| Eksik bilgi kontrolü | Başarılı | Başarılı | Başarılı |
+| Bilgi uydurmama | Başarılı | Başarılı | Başarılı |
+| Çıktı düzeni | İyi | Çok iyi | Çok iyi |
+| Kurallara bağlılık | İyi | Çok iyi | Çok yüksek |
+
+### 7. Sonuç
+
+Üç prompt da başarılı sonuçlar üretmiştir. Ancak üçüncü promptta kısıtlamalar ve doğrulama kuralları daha ayrıntılı tanımlanmıştır.
+
+Bu nedenle üçüncü prompt en başarılı prompt olarak değerlendirilmiştir. Çünkü sistemin yanlış rota oluşturmasını önlemeye yönelik daha açık kurallar içermektedir.
 
 İki prompt da verilen üç kullanıcı isteğine doğru cevaplar vermiştir.
 
