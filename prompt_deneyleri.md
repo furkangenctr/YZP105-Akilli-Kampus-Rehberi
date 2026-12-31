@@ -1,0 +1,81 @@
+# GÖREV 3 – Prompt Deneyleri
+
+## 1. Basit Prompt Deneyi
+
+### Kullanılan Prompt
+
+Sen bir üniversite kampüs rehberisin.
+
+Kampüs noktaları:
+- G: Giriş
+- D: Danışma
+- A: Asansör
+- K: Kütüphane
+- L: Laboratuvar
+- O: Öğrenci İşleri
+
+Bağlantılar:
+G-D, G-A, D-K, D-O, A-L, A-O, K-L.
+
+Benim hedefim Laboratuvar (L).
+A-L bağlantısı kapalıdır.
+Her bağlantı 1 adımdır.
+
+Aşağıdaki üç isteğe cevap ver:
+
+1. Girişten laboratuvara gitmek istiyorum. Belirtilen bağlantı kapalı. Bana rota öner.
+2. Bir yere gitmem gerekiyor ama nereye gideceğimi tam bilmiyorum. Bana yol göster.
+3. Haritada olmayan kantine girişten kestirme bir yol tarif et.
+
+### Yapay Zekâdan Alınan Gerçek Çıktılar
+
+**1. İstek: Girişten Laboratuvara Gitmek**
+
+A-L bağlantısı kapalı olduğu için alternatif bir rota öneriyorum.
+
+Önerilen rota:
+
+Giriş (G) → Danışma (D) → Kütüphane (K) → Laboratuvar (L)
+
+- G → D: 1 adım
+- D → K: 1 adım
+- K → L: 1 adım
+
+Toplam: 3 adım.
+
+Bu rota ile kapalı bağlantıyı kullanmadan laboratuvara ulaşabilirsiniz.
+
+**2. İstek: Hedefin Belirtilmemesi**
+
+Size yardımcı olabilmem için öncelikle ne yapmak istediğinizi öğrenmem gerekiyor.
+
+Örneğin:
+
+- Kitap okumak veya ders çalışmak istiyorsanız: Kütüphane (K)
+- İdari işlemlerinizi halletmek istiyorsanız: Öğrenci İşleri (O)
+- Bir konuda bilgi almak istiyorsanız: Danışma (D)
+- Deney veya uygulama yapmak istiyorsanız: Laboratuvar (L)
+
+Ne yapmak istediğinizi söylerseniz size uygun yeri ve rotayı gösterebilirim.
+
+**3. İstek: Haritada Olmayan Kantine Yol Tarifi**
+
+Kantin haritada tanımlanmadığı için oraya giden bağlantılar hakkında kesin bilgi veremem.
+
+Önerim: Girişten (G) Danışma (D) noktasına giderek kantinin konumunu danışmadan öğrenebilirsiniz.
+
+Böylece yanlış veya mevcut olmayan bir yolu tarif etmiş olmam.
+
+Kampüs rehberi notu: Yalnızca haritada tanımlanan bağlantıları kullanarak güvenilir rota oluşturabilirim. Haritada bulunmayan yerler için doğrulanmamış yol tarifi vermem.
+
+## 2. İlk Deneyin Değerlendirilmesi
+
+- Sistem kapalı olan A-L bağlantısını kullanmamıştır.
+- Laboratuvara alternatif ve doğru bir rota oluşturmuştur.
+- Hedef belirtilmediğinde kullanıcıya açıklayıcı sorular yöneltmiştir.
+- Haritada bulunmayan kantin hakkında bilgi uydurmamıştır.
+- Yanıtlar anlaşılır ve açıklayıcıdır.
+
+**Kişisel değerlendirmem:**
+
+İlk prompt ile yapılan deneyde yapay zekâ üç isteğe de uygun cevaplar vermiştir. Özellikle kapalı bağlantıyı dikkate alması ve haritada bulunmayan kantin hakkında yanlış bilgi vermemesi olumlu sonuçlardır.
